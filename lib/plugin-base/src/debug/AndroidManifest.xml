@@ -1,13 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools">
-
-    <queries tools:node="remove">
-        <package android:name="org.fcitx.fcitx5.android" />
-    </queries>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <queries>
-        <package android:name="org.fcitx.fcitx5.android.debug" />
+        <package android:name="com.aipinyin.ime" />
     </queries>
 
     <application>
@@ -15,13 +10,9 @@
             android:name=".AboutActivity"
             android:directBootAware="true"
             android:exported="true"
-            android:theme="@style/DeviceSettingsTheme"
-            tools:targetApi="24">
-            <intent-filter tools:node="remove">
-                <action android:name="org.fcitx.fcitx5.android.plugin.MANIFEST" />
-            </intent-filter>
+            android:theme="@style/DeviceSettingsTheme">
             <intent-filter>
-                <action android:name="org.fcitx.fcitx5.android.debug.plugin.MANIFEST" />
+                <action android:name="com.aipinyin.ime.plugin.MANIFEST" />
             </intent-filter>
         </activity>
     </application>

@@ -47,7 +47,7 @@ class AndroidAppConventionPlugin : AndroidBaseConventionPlugin() {
                     signingConfig = signingConfigs.fromProjectEnv(target)
                 }
                 debug {
-                    applicationIdSuffix = ".debug"
+                    // no applicationIdSuffix — keep same package name for plugin compatibility
                 }
                 all {
                     // remove META-INF/version-control-info.textproto

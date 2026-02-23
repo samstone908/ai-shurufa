@@ -67,6 +67,7 @@ class TextKeyboard(
             ),
             listOf(
                 LayoutSwitchKey("?123", ""),
+                LayoutSwitchKey("T9", T9Keyboard.Name, 0.1f, KeyDef.Appearance.Variant.AltForeground),
                 CommaKey(0.1f, KeyDef.Appearance.Variant.Alternative),
                 LanguageKey(),
                 SpaceKey(),

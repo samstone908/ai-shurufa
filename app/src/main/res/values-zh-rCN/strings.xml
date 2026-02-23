@@ -229,6 +229,12 @@
     <string name="restarting_fcitx">正在重新启动 Fcitx</string>
     <string name="plugin_needs_reload">检测到插件更改，点此重新加载</string>
     <string name="no_plugins">无可用插件</string>
+    <string name="rime_plugin_install_title">安装拼音引擎</string>
+    <string name="rime_plugin_install_message">AI输入法使用 RIME 作为拼音引擎，点击安装即可完成一次性配置。</string>
+    <string name="rime_plugin_install">安装</string>
+    <string name="rime_plugin_skip">稍后</string>
+    <string name="rime_installed_success">拼音引擎安装成功</string>
+    <string name="rime_install_permission_denied">未授予安装权限，你可以稍后在插件页面手动安装。</string>
     <string name="removed_n_items">已移除 %1$d 个项目</string>
     <string name="whether_reset_switch_preference">是否要将此设置重置为默认值？</string>
     <string name="enabled">启用</string>

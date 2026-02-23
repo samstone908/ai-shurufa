@@ -31,6 +31,7 @@ import org.fcitx.fcitx5.android.databinding.ActivityMainBinding
 import org.fcitx.fcitx5.android.ui.main.settings.SettingsRoute
 import org.fcitx.fcitx5.android.ui.setup.SetupActivity
 import org.fcitx.fcitx5.android.utils.Const
+import org.fcitx.fcitx5.android.utils.PluginInstallHelper
 import org.fcitx.fcitx5.android.utils.item
 import org.fcitx.fcitx5.android.utils.navigateWithAnim
 import org.fcitx.fcitx5.android.utils.parcelable
@@ -94,6 +95,12 @@ class MainActivity : AppCompatActivity() {
         }
         processIntent(intent)
         checkNotificationPermission()
+        PluginInstallHelper.ensureRimeInstalled(this)
+    }
+
+    override fun onResume() {
+        super.onResume()
+        PluginInstallHelper.onResume(this)
     }
 
     override fun onNewIntent(intent: Intent) {
@@ -164,6 +171,10 @@ class MainActivity : AppCompatActivity() {
     }
 
     private var needNotifications by AppPrefs.getInstance().internal.needNotifications
+
+    private fun checkRimePlugin() {
+        PluginInstallHelper.ensureRimeInstalled(this)
+    }
 
     private fun checkNotificationPermission() {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {

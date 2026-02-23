@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name_release">Fcitx5</string>
-    <string name="app_name_debug">Fcitx5 (Debug)</string>
+    <string name="app_name_release">AI输入法</string>
+    <string name="app_name_debug">AI输入法 (Debug)</string>
     <string name="save">Save</string>
     <string name="input_methods">Input Methods</string>
     <string name="add_input_method">Add Input Method</string>
@@ -229,6 +229,12 @@
     <string name="restarting_fcitx">Restarting Fcitx</string>
     <string name="plugin_needs_reload">Plugin changes detected, click here to reload</string>
     <string name="no_plugins">No plugins available</string>
+    <string name="rime_plugin_install_title">Install Pinyin Engine</string>
+    <string name="rime_plugin_install_message">AI Shurufa uses RIME as its pinyin engine. Click Install to complete the one-time setup.</string>
+    <string name="rime_plugin_install">Install</string>
+    <string name="rime_plugin_skip">Later</string>
+    <string name="rime_installed_success">Pinyin engine installed successfully</string>
+    <string name="rime_install_permission_denied">Install permission not granted. You can install the plugin later from the Plugins page.</string>
     <string name="removed_n_items">Removed %1$d item(s)</string>
     <string name="whether_reset_switch_preference">Would you like to reset this preference to default?</string>
     <string name="enabled">Enabled</string>
